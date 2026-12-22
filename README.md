@@ -20,7 +20,7 @@ Free online tool that splits highland dance competition registrations into age g
 
 Environment variables (optional, see `env.d.ts`):
 
-- `VITE_SCOTDANCE_URL`: the ScotDance.app whose `embed.js` Send opens (default `https://next.scotdance.app`)
+- `VITE_SCOTDANCE_URL`: the ScotDance.app whose `embed.js` Send opens (default `https://scotdance.app`)
 - `VITE_ENTRIES_ORIGIN`: an optional `http://localhost:PORT` or `http://127.0.0.1:PORT` Entries sender for development. Production accepts only `https://entries.scotdance.app`. Development also accepts both loopback hosts on port 5290.
 
 For the complete local flow, run Entries on port 5290 and `npm run dev -- --port 5291` here. Point Entries at `http://localhost:5291`.
@@ -51,4 +51,4 @@ npm run build
 npm exec --yes --package wrangler@4.160.1 -- wrangler deploy --config wrangler.jsonc
 ```
 
-Wrangler must already be authenticated to the `mismith` Cloudflare account. The matching ScotDance Next importer must be deployed first because exports include explicit Studio headers and an optional competition destination. The default embed comes from `https://next.scotdance.app`; the legacy app remains at `https://scotdance.app`.
+Wrangler must already be authenticated to the `mismith` Cloudflare account. The matching ScotDance Next importer must be deployed first because exports include explicit Studio headers and an optional competition destination. The default embed comes from `https://scotdance.app`; the legacy app remains at `https://scotdance.app`.
