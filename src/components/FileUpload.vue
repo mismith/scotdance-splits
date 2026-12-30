@@ -59,8 +59,8 @@ function handleFileChange(event: Event) {
       v-show="isOverDropZone"
       class="fixed inset-4 border-2 border-dashed border-primary bg-background/50 backdrop-blur-md rounded-4xl pointer-events-none z-50"
     >
-      <div class="w-full h-full flex items-center justify-center">
-        <div class="text-5xl font-semibold text-primary animate-pulse">Drop your CSV file here</div>
+      <div class="w-full h-full flex items-center justify-center p-8">
+        <div class="text-3xl sm:text-5xl font-semibold text-primary text-center text-balance animate-pulse">Drop your CSV file here</div>
       </div>
     </div>
 
